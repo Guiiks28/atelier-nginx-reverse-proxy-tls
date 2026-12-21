@@ -1,7 +1,5 @@
 # Atelier nginx — Serveur web de production, reverse proxy et TLS
 
-Atelier réalisé le 21/12/2026 dans le cadre de ma formation Administrateur d'Infrastructures Sécurisées (AIS), école O'clock.
-
 ## Objectif
 
 Mettre en production deux applications web derrière un reverse proxy nginx, sur une seule machine : plusieurs sites, des applications non exposées directement, du TLS fonctionnel et des journaux séparés par site.
